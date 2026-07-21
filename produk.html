@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Produk Hukum - SIPRAH</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="header">
+    <div class="container">
+        <div class="logo-area">
+            <img src="images/logo.png" alt="Logo SIPRAH">
+            <div>
+                <h1>SIPRAH</h1>
+                <p>Sistem Informasi Produk Hukum</p>
+                <span>Bagian Hukum Pemerintah Kabupaten Maluku Tengah</span>
+            </div>
+        </div>
+    </div>
+</header>
+
+<section class="hero">
+    <img src="images/banner.png" alt="Banner SIPRAH">
+</section>
+
+<main class="container produk-page">
+
+    <h2>Daftar Produk Hukum</h2>
+    <p class="subjudul">
+        Data produk hukum Pemerintah Kabupaten Maluku Tengah
+    </p>
+
+    <!-- PERATURAN DAERAH -->
+    <section id="perda" class="produk-section">
+        <h3>📘 Peraturan Daerah</h3>
+
+        <table class="produk-table">
+            <thead>
+                <tr>
+                    <th>Nomor</th>
+                    <th>Tahun</th>
+                    <th>Tentang</th>
+                    <th>Aksi</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr class="data-row">
+                    <td>1</td>
+                    <td>2025</td>
+                    <td>APBD Kabupaten Maluku Tengah</td>
+                    <td><a href="pdf/perda-apbd-2025.pdf" target="_blank" class="btn-table">
+    Lihat PDF
+                </tr>
+                <tr class="data-row">
+                    <td>2</td>
+                    <td>2024</td>
+                    <td>Retribusi Daerah</td>
+                    <td><a href="pdf/perda-retribusi-2024.pdf" target="_blank" class="btn-table">
+    Lihat PDF
+
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <!-- PERATURAN BUPATI -->
+    <section id="perbup" class="produk-section">
+        <h3>📙 Peraturan Bupati</h3>
+
+        <table class="produk-table">
+            <thead>
+                <tr>
+                    <th>Nomor</th>
+                    <th>Tahun</th>
+                    <th>Tentang</th>
+                    <th>Aksi</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr class="data-row">
+                    <td>12</td>
+                    <td>2018</td>
+                    <td>Kedudukan dan Susunan Organisasi</td>
+                    <td><a href="pdf/perbup-organisasi-2018.pdf" target="_blank" class="btn-table">
+    Lihat PDF
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <!-- KEPUTUSAN BUPATI -->
+    <section id="keputusan" class="produk-section">
+        <h3>📗 Keputusan Bupati</h3>
+
+        <table class="produk-table">
+            <thead>
+                <tr>
+                    <th>Nomor</th>
+                    <th>Tahun</th>
+                    <th>Tentang</th>
+                    <th>Aksi</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr class="data-row">
+                    <td>188</td>
+                    <td>2026</td>
+                    <td>Pembentukan Tim Penyusun Produk Hukum</td>
+                    <td>
+                        <a href="pdf/kepbup-tim-2026.pdf"
+                        target="_blank"
+                        class="btn-table">
+                        Lihat PDF
+                    </a>
+                </td>
+            </tr>    
+                    
+            </tbody>
+        </table>
+    </section>
+
+    <!-- PENCARIAN -->
+    <section id="pencarian" class="produk-section">
+        <h3>🔍 Pencarian Produk Hukum</h3>
+
+        <div class="search-box">
+            <input type="text" id="searchInput"
+                   placeholder="Masukkan nomor, tahun, atau kata kunci...">
+            <button>Cari</button>
+        </div>
+    </section>
+
+</main>
+
+<footer class="footer-modern">
+    <div class="footer-bottom">
+        © 2026 SIPRAH — Sistem Informasi Produk Hukum | Pemerintah Kabupaten Maluku Tengah
+    </div>
+</footer>
+
+</body>
+</html>
+
+<script>
+const searchInput = document.getElementById('searchInput');
+const rows = document.querySelectorAll('.data-row');
+
+searchInput.addEventListener('keyup', function () {
+    const keyword = this.value.toLowerCase();
+
+    rows.forEach(row => {
+        const text = row.textContent.toLowerCase();
+
+        if (text.includes(keyword)) {
+            row.style.display = '';
+        } else {
+            row.style.display = 'none';
+        }
+    });
+});
+</script>
